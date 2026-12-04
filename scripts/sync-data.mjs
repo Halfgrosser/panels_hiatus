@@ -680,6 +680,7 @@ function inferRssFormat(title) {
     [/^Тула LIVE/i, "Тула LIVE", ""],
     [/^Бонусная часть/i, "Бонус", ""],
     [/^«На \(звуковых\) полях»/i, "На звуковых полях", ""],
+    [/^«На ночь глядя»/i, "На ночь глядя", ""],
   ];
 
   for (const [pattern, podcast, fixedNumber] of formats) {
